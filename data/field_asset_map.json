@@ -37,7 +37,8 @@
   "homebase.pricing": [
     "asset_01",
     "asset_02",
-    "asset_03"
+    "asset_03",
+    "asset_09"
   ],
   "homebase.scheduling": [
     "asset_01",
@@ -52,7 +53,8 @@
   "homebase.time": [
     "asset_01",
     "asset_02",
-    "asset_03"
+    "asset_03",
+    "asset_09"
   ],
   "homebase.payroll": [
     "asset_01",
@@ -62,12 +64,14 @@
   "homebase.operational": [
     "asset_01",
     "asset_02",
-    "asset_03"
+    "asset_03",
+    "asset_09"
   ],
   "homebase.commercial": [
     "asset_01",
     "asset_02",
-    "asset_03"
+    "asset_03",
+    "asset_09"
   ],
   "deputy.pricing": [
     "asset_01",
